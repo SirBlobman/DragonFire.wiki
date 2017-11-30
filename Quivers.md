@@ -1,0 +1,1 @@
+Right clicking on one opens a five slot inventory that can store arrows. Bows can shoot arrows out of quivers. Quivers can hold Arrows, Spectral Arrows, Potion Tipped Arrows, Ender Arrows, Explosive Arrows
