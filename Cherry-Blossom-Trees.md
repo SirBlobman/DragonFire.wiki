@@ -1,0 +1,1 @@
+A new type of tree that has a red wood. Cherry Wood Planks can be crafted into stairs, slabs, doors, fences, gates and boats. Cherry Blossom Leaves also have a rare chance to drop cherries.
