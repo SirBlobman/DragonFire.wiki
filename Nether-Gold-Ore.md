@@ -1,0 +1,1 @@
+Gold Ore can be found in the Nether with a new Gold Ore Netherrack texture.
