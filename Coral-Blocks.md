@@ -1,0 +1,1 @@
+A decorative block found in oceans. Can be crafted into coral bricks.
