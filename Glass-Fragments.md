@@ -1,0 +1,1 @@
+Glass is now like glowstone and drops 2 - 4 glass fragments. Four glass fragments creates one glass block. Stained Glass & Obsidian Glass Fragments are also available. 
