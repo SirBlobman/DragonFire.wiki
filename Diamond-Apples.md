@@ -1,0 +1,1 @@
+Gives Regen II, Resistance III, Speed II
