@@ -1,0 +1,1 @@
+Obtained from smelting nether warts. Can be eaten for 1.5 hunger bars. Chance of giving Fire Resistance when eaten.
