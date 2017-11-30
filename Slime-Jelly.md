@@ -1,0 +1,1 @@
+Edible slime. Crafted in a shapeless recipe with two sugar and two slimeballs
