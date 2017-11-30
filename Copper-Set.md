@@ -1,0 +1,1 @@
+Copper is between Stone and Iron and this will make iron ore rarer to find. All tools and armour are crafted normally and copper tools and armour can be smelted into copper nuggets like gold and iron.
