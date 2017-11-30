@@ -1,0 +1,1 @@
+Adding a rare drop from villager loot chests, a "Vllage Hoe", that when harvesting crops gives you a small chance to get 4 - 5x more from that crop. 
