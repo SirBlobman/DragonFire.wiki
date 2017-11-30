@@ -1,0 +1,1 @@
+Bark Blocks like the ones added in 1.13 with a tree bark texture on all six sides. Crafted by putting four logs into a crafting table to get three bark blocks
