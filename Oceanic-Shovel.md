@@ -1,0 +1,1 @@
+A rare shovel found from Sunken Treasure that makes breaking blocks faster underwater.
