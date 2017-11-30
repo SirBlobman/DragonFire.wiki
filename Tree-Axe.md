@@ -1,0 +1,1 @@
+Found in Jungle Temples, the Tree Axe can cut down whole trees after destroying only a single block. 
