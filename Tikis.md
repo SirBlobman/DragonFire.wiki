@@ -1,0 +1,1 @@
+Tikis that are found in jungles and hold tiki torches that can light you on fire. Tikis can also use spears that are like throw-able swords, with a longer range. Tikis can be found in tiki huts and drop 3-4 pineapple slices.  
