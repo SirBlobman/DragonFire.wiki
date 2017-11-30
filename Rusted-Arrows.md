@@ -1,0 +1,1 @@
+0-2 Rusted Arrows are dripped from Draugs and give Corrosion when shot.
