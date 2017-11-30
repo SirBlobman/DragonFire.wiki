@@ -1,0 +1,1 @@
+A potion that adds a chestplate to the armor bar until it wears off. Can be obtained by brewing a Potion of Toughness with an Iron Ingot and a Strength Potion. Potion Color hex code: #efe67f
