@@ -1,0 +1,1 @@
+Made from a stick and a glass shard, Glass Daggers are extremely cheap to make but only have around 50 durability. Glass Daggers also only give 4 attack damage but are given sharpness when crafted.
