@@ -1,0 +1,1 @@
+Melon Rod - instead of getting fish, melon rods adds one half shank to your hunger bar and rarely your health bar.
