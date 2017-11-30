@@ -1,0 +1,1 @@
+Crafted with just 1 sugar and a cookie, sugar cookies give Jump Boost and Speed I for 15 seconds.
