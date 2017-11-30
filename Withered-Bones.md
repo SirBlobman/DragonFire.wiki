@@ -1,0 +1,1 @@
+Withered Bones are a rare wither skeleton drop that can be brewed into a potion of decay that gives the wither effect (from MCPE)
