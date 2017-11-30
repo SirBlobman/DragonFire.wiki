@@ -1,0 +1,1 @@
+The reinforced Fishing Rod is a Fishing Rod that has a higher durability and fishes slightly faster. It can only be found from Fishing.
