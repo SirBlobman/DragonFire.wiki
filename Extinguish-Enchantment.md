@@ -1,0 +1,1 @@
+Extinguish  is an enchantment for boots that puts out all fire around the wearer.  Extinguish I & II are found in Enchantment Tables. 
