@@ -1,0 +1,1 @@
+Grapes are a rare drop from leaves which can be used to create grape juice. Grape juice can give a small speed buff. Grapes can also be crafted into Grape seeds which can be planted to start a grape farm.
