@@ -1,0 +1,11 @@
+New enchant that increases attack damage against the following mobs:
+- mummies
+- zombies
+- husks
+- skeletons
+- strays
+- wither skeletons
+- zombie pigmen
+- illagers
+- villagers
+- zombies
