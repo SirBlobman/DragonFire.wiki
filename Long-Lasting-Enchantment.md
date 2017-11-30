@@ -1,0 +1,1 @@
+Adds extra durability to the piece of object it's enchanted to
