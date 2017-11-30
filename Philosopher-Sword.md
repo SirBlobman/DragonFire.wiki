@@ -1,0 +1,1 @@
+Crafted from a golden sword surrounded with experience bottles, the Philosopher Sword gives the player more exp (30% increase) from killing mobs.
