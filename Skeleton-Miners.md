@@ -1,0 +1,1 @@
+Skeletons found in Mineshafts that attack with pickaxes and wear Miner's Helmets. Miner's Helmet's are dropped from the Skelton Miners and light up the area around you when worn.
