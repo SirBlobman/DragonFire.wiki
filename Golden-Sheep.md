@@ -1,0 +1,1 @@
+Golden Sheep are a vary rare variant of sheep that can grow golden wool. Golden Wool can be crafted into four golden nuggets or can be used to craft a golden bed. Golden beds give absorption for a short period of time after slept in.
