@@ -1,0 +1,1 @@
+Essentially just a pumpkin pie crafted with apples replacing the pumpkins. Fills 9 hunger (one higher than pumpkin pie).
