@@ -1,0 +1,1 @@
+Found in mushroom dungeons. Regenerates 2 durability per min
