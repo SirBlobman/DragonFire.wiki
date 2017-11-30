@@ -1,0 +1,1 @@
+A rare drop from nether fortress chests, that can be used to fish in lava and all fish that are fished with the Nether Rod are cooked.
