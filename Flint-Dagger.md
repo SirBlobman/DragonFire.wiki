@@ -1,0 +1,1 @@
+Crafted like a glass dagger with a piece of flint instead of a glass shard. Doesn’t come with sharpness when crafted and does 3 damage.
