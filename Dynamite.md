@@ -1,0 +1,1 @@
+Throwable TNT. Nuclear Dynamite is also available and Dynamite can be used to create a TNT arrow that can be launched further than regular TNT with a bow
