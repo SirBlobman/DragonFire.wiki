@@ -1,0 +1,1 @@
+An enemy that steals your armor and weapons. and uses them in battle against you, and you have to kill it to get them back.
