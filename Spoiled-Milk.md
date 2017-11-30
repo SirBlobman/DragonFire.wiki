@@ -1,0 +1,1 @@
+Brewed with Rotten Flesh and a Milk Bucket instead of a traditional water bottle or potion, spoiled milk removes only negative potion effects when drank. Negative Effects; Slowness, Mining Fatigue, Blindness, Hunger, Weakness, Poison, Wither, Bad Luck and Nausea. Drinking Sour Milk gives Nausea in return for removing negative effects.
