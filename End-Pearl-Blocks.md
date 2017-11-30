@@ -1,0 +1,1 @@
+A storage block for ender pearls. Walking on the block adds a chance of being teleported.
