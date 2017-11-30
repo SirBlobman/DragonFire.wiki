@@ -1,0 +1,1 @@
+Emerald Horse Armour is a rare horse armour obtained only in Blacksmith loot chests, having the same rarity as other horse armour found in village blacksmiths.
