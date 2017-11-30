@@ -1,0 +1,1 @@
+New villager that sells Noteblocks, Jukeboxes and Music Discs. This villager is the only way you can get the dog music disc in survival. 
