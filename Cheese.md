@@ -1,0 +1,1 @@
+Craft four cheese with two milk buckets in a shapeless recipe. Used for pizza recipe and can be eaten for 3 (6 halves) hunger.
