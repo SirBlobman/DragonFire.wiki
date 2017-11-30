@@ -1,0 +1,1 @@
+water mob, attacks squids. Sharks are hostile mobs which attack squids and players in water. 
