@@ -1,0 +1,1 @@
+A rare desert plant that can be crafted into Brimpetals or can be used to smelt up to six items. Brimpetals can be used as a single time Flint and Steel. Can also be brewed into a Potion of Haste.
