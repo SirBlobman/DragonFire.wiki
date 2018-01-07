@@ -1,0 +1,1 @@
+Moss is a material dropped from Jungle Spiders. Right clicking moss on a water source creates Wet Moss. Wet Moss can be eaten for low hunger and fifteen seconds regeneration. Moss can also be used to craft Mossy Cobblestone.
