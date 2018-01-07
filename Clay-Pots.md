@@ -1,0 +1,1 @@
+Found in caves and structures and can be broken without tools. Breaking one gives a random item from a custom loot table. Uses a custom model.
